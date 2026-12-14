@@ -42,6 +42,10 @@ I parametri dipendenti dall'ambiente sono raccolti in un unico file, `phygital.s
 
 ## Version History
 
+### Versione 1.7
+
+-   Aggiunti i margini laterali e inferiore al blocco del contenuto principale (`div#block-visitgenoa-content`) in `css/style.css`, il foglio di stile comune a tutte le pagine del modulo; `css/phygital.css` è caricato solo dalla pagina di test `/phygital`
+
 ### Versione 1.6
 
 -   Le icone delle tipologie POI (menu "Visualizza su mappa" e marker sulla mappa) sono lette dal campo `icona` dell'endpoint `get_tipologie_poi` invece che da file locali
